@@ -9,3 +9,6 @@ gs.action.getGlideURI().toString().startsWith('api/now/sp')
 
 Q: I am trying to get started to create Client Side scripts for the Portal UI Action, but I don't know where to start?\
 A: There are several example scripts (GlideAjax, Prompts, Confirm, ...) available as [templates](https://www.servicenow.com/docs/csh?topicname=template-bar.html&version=latest) to get you started.
+
+Q: How can I override the green "Save" button on the widget form?\
+A: Create a UI Action with action_name=sysverb_update
